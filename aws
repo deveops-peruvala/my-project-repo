@@ -1,0 +1,67 @@
+Day-1 how to install jenkins required tools
+
+craate instance and mandatary to took 2 cpu 4 Gb of ram and 25 GB disk and install 
+need to add elastic IP goto ealstic option  and lanch elastic and allow and goto select action>> associate elastic ip open allow >> allocate permanet ip address
+
+yum update
+    3  yum install git -y
+    4  git --version
+    5  yum install java-21* -y
+    6  java --version
+    7  df -h
+    8  cd /opt/
+    9  ls
+   10  wget https://dlcdn.apache.org/maven/maven-3/3.9.16/binaries/apache-maven-3.9.16-bin.tar.gz
+   11  ls
+   12  cd aws/
+   13  ls
+   14  cd ..
+   15  ls
+   16  tar -xvzf apache-maven-3.9.16-bin.tar.gz 
+   17  ls
+   18  mv apache-maven-3.9.16 maven
+   19  ls
+   20  rm -rf apache-maven-3.9.16-bin.tar.gz 
+   21  ls
+   22  pwd
+   23  cd maven/
+   24  pwd
+   25  ls
+   26  cd
+   27  find /usr/lib/jvm/java-21/ | head -n 3
+   28  find /usr/lib/jvm/java-21* | head -n 3
+   
+   31  ls -a
+   32  vim .bash_profile 
+   33  find /usr/lib/jvm/java-21* | head -n 3
+   34  vim .bash_profile 
+
+# .bash_profile
+
+# Get the aliases and functions
+if [ -f ~/.bashrc ]; then
+        . ~/.bashrc
+fi
+JAVA_HOME=/usr/lib/jvm/java-21-amazon-corretto.x86_64
+M2_HOME=/opt/maven
+M2=/opt/maven/bin
+PATH=$PATH:$HOME/bin:$JAVA_HOME/bin:$M2_HOME:$M2
+export PATH
+
+# User specific environment and startup programs
+
+   35  mavn --version
+   36  mvn --version
+   37  ls
+   38  echo $java_home
+   39  echo $JAVA_HOME
+   40  echo $M2
+   41  echo $M2_HOME
+   42  wget -O /etc/yum.repos.d/jenkins.repo     https://pkg.jenkins.io/rpm-stable/jenkins.repo
+   43  yum install jenkins
+   44  systemctl status jenkins 
+   45  systemctl start jenkins 
+   46  chkconfig jenkins on 
+   47  cat /var/lib/jenkins/secrets/initialAdminPassword
+http://3.7.1.159:8080/  admin admin@123
+
