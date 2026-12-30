@@ -4,4 +4,6 @@ If any server down issue we will raise TT and we follow up meylevel and its cabl
 
 We will create case IDs for Sify access and inward and outward case ids and telco FEs access and our FE access in all data Sify data centres 
 
-If any new trunk cable connection through server end we will raise case ID and we will call tack with help of Sify team and connect it 
+
+tar cvzf scoreservice.2026-12-28.log.tgz scoreservice.2026-12-28.**.log
+tar cvzf scoreservice.2026-12-28.log.tgz scoreservice.2026-12-28.**.log
